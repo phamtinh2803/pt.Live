@@ -1,6 +1,6 @@
 {
-  "version": "0.1.6",
-  "url": "https://github.com/phamtinh2803/pt.Live/releases/download/v0.1.6/pt.Live-0.1.6.exe",
-  "sha256": "b4f623a9a07c34bef100c342436d7295ebaeb20f0524cfa22a8f7ceef4758760",
-  "notes": "pt.Live 0.1.6 - cập nhật tự động.\n- Live Singing DAW với giao diện tối\n- ASIO low-latency\n- VST3 plugin support\n- MASTER recording\n- Tự kiểm tra cập nhật khi khởi động\n- Sửa lỗi mất icon (nốt nhạc, v.v.) trên bản cài đặt"
+  "version": "0.1.7",
+  "url": "https://github.com/phamtinh2803/pt.Live/releases/download/v0.1.7/pt.Live-0.1.7.exe",
+  "sha256": "2afd9ca8c6b07d7b1cf5862f00c75f3a56532ca85a2f3d7b543e84f0bf115e8e",
+  "notes": "pt.Live 0.1.7 - cập nhật tự động.\n- Thêm chú thích (tooltip) tiếng Việt cho các thành phần của DAW\n- Thanh đo bên phải có thêm chế độ LUFS (chuẩn YouTube -14): nhấn để chuyển VU / LUFS\n- Track MASTER có nút Solo (làm mờ vì không dùng được) cho đồng bộ với các track khác\n- Nút X của bảng điều khiển hỏi xác nhận Có / Không trước khi đóng\n- Nút ẩn / hiện DAW: giữ 1 giây để hiện lại\n- Gọn thư mục dữ liệu trong %APPDATA%\\ptLive: cài đặt gộp vào settings.ini, dữ liệu vào data\\, log vào logs\\ (tự chuyển từ bản cũ, không mất cài đặt)\n- Sửa lỗi hiển thị chữ tiếng Việt trong tooltip"
 }
