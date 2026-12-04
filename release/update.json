@@ -1,6 +1,6 @@
 {
-  "version": "0.1.7",
-  "url": "https://github.com/phamtinh2803/pt.Live/releases/download/v0.1.7/pt.Live-0.1.7.exe",
-  "sha256": "2afd9ca8c6b07d7b1cf5862f00c75f3a56532ca85a2f3d7b543e84f0bf115e8e",
-  "notes": "pt.Live 0.1.7 - cập nhật tự động.\n- Thêm chú thích (tooltip) tiếng Việt cho các thành phần của DAW\n- Thanh đo bên phải có thêm chế độ LUFS (chuẩn YouTube -14): nhấn để chuyển VU / LUFS\n- Track MASTER có nút Solo (làm mờ vì không dùng được) cho đồng bộ với các track khác\n- Nút X của bảng điều khiển hỏi xác nhận Có / Không trước khi đóng\n- Nút ẩn / hiện DAW: giữ 1 giây để hiện lại\n- Gọn thư mục dữ liệu trong %APPDATA%\\ptLive: cài đặt gộp vào settings.ini, dữ liệu vào data\\, log vào logs\\ (tự chuyển từ bản cũ, không mất cài đặt)\n- Sửa lỗi hiển thị chữ tiếng Việt trong tooltip"
+  "version": "0.1.8",
+  "url": "https://github.com/phamtinh2803/pt.Live/releases/download/v0.1.8/pt.Live-0.1.8.exe",
+  "sha256": "7e1554018ff95f74d3d0987b1aee73f59acc9ff83140816ca0c44ba9ccdb1647",
+  "notes": "pt.Live 0.1.8\n- Sửa lỗi gói bản quyền Vĩnh viễn không kích hoạt được; máy đã kích hoạt vẫn dùng được khi máy chủ ngừng hoạt động\n- Smile mới ngay trong phần mềm: chữ lớn dễ đọc, mỗi lúc một âm, gán phím tắt (chuột phải), đưa từng âm lên thanh THÊM NÚT\n- Khi phát Smile, nhạc trình duyệt, YouTube và phần mềm nghe nhạc / xem video tự giảm 50%\n- Cửa sổ LUFS chi tiết: đo nhanh vùng chọn, nút Kết quả dễ hiểu, Tự chỉnh Waves L2, mốc mặc định -13 (Facebook / TikTok)\n- Âm thanh chuẩn hơn: pan track stereo kiểu balance, send PRE theo pan, kéo send xuống đáy là tắt hẳn, đồng hồ MASTER đo sau fader\n- Thu âm / cắt ghép: clip mới nằm trên clip cũ, fade 5 ms chỗ nối, lưới trên clip, sóng âm cao đầy track\n- Thanh KEY trên toolbar; chuột phải ô tên key để dò MANUAL; GHI ÂM chuột phải để chọn định dạng\n- Solo kênh FX nghe riêng tiếng vang; nhấp đúp thước thời gian để phát từ đó\n- Cửa sổ Cài đặt đồng bộ giao diện; sửa nhiều lỗi hiển thị\n- Tăng bảo mật: điều khiển bằng điện thoại chỉ trong mạng nội bộ, kiểm tra file cập nhật chặt hơn"
 }
